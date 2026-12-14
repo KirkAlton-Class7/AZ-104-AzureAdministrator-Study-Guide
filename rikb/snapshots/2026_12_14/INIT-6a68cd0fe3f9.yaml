@@ -1,0 +1,7 @@
+execution_id: INIT-6a68cd0fe3f9
+execution_mode: bootstrap
+analysis_date: "2026-12-14T02:49:59+00:00"
+commit: c3518ac9056c5cf1b96f025d7294f1a572bb1b95
+coverage: Tracked tree, file types and root project entry documents; runtime behavior is unverified.
+repository: KirkAlton-Class7/AZ-104-AzureAdministrator-Study-Guide
+observations: KirkAlton-Class7/AZ-104-AzureAdministrator-Study-Guide contains 11 tracked paths in the analyzed source tree. The largest recognized file groups are Markdown (10 .md files).
